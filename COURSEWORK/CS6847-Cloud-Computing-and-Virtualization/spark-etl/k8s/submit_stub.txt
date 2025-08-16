@@ -1,0 +1,2 @@
+# Example spark-submit (adjust image/namespace/cluster URL):
+# spark-submit #  --master k8s://https://YOUR-K8S-API:6443 #  --deploy-mode cluster #  --name spark-etl-demo #  --conf spark.kubernetes.container.image=docker.io/bitnami/spark:3.4 #  --conf spark.kubernetes.namespace=default #  local:///opt/app/spark_job.py --rows 2000000 --out /data/out

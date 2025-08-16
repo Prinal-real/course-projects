@@ -1,0 +1,5 @@
+mmh3
+pyspark>=3.4
+flask==3.0.0
+redis==5.0.1
+pyjwt==2.8.0
